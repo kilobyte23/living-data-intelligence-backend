@@ -8,6 +8,8 @@ import asyncio
 import os
 from dotenv import load_dotenv
 
+load_dotenv()
+
 from app.api import database, schema, graph, metrics, drilldown, hierarchy, ai, data_explorer, data_flow, chat, agent, evolution, intelligence
 
 from app.services.connection_manager import ConnectionManager
